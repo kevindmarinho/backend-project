@@ -2,6 +2,8 @@
 
 API REST desenvolvida em **Kotlin** com **Spring Boot 4**, com objetivo de suprir o trabalho final da disciplina de Backend do curso de Desenvolvimento de Aplicativos Móveis.
 
+Desenvolvedor: Kevin Dias Marinho
+
 Vídeo demonstração: https://www.youtube.com/watch?v=rt9-CZAouZ4
 ---
 
@@ -205,31 +207,3 @@ src/main/kotlin/br/pucpr/authserver/
     ├── product/                  # Produto, specifications, service, controller
     └── order/                    # Pedido, linhas, service, controller
 ```
-
----
-
-## Testes
-
-```bash
-.\gradlew.bat test
-# ou
-./gradlew test
-```
-
-Inclui, entre outros, testes de segurança para **DELETE** de produto (com e sem token), usando **MockMvc** e Spring Security Test.
-
----
-
-## Observações para produção
-
-- Substituir o **segredo JWT** hardcoded por variável de ambiente ou cofre de secrets.  
-- **Nunca** armazenar senhas em texto plano; usar hash (ex.: BCrypt) e política de senha alinhada ao risco.  
-- Reavaliar a política **`permitAll`** para métodos que não sejam GET/HEAD/OPTIONS (hoje POST/PUT/PATCH estão abertos na configuração mostrada).  
-- Trocar H2 por banco persistente e revisar `ddl-auto`.  
-- Desabilitar ou proteger **H2 Console** e **Swagger** em ambientes expostos.
-
----
-
-## Licença e autoria
-
-Projeto acadêmico / exemplo (`group`: `br.pucpr`, versão `0.0.1-SNAPSHOT`). Ajuste licença e metadados conforme a política da sua instituição ou organização.
