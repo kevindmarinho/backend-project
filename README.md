@@ -1,24 +1,8 @@
 # Auth Server — API REST com JWT e Spring Boot
 
-API REST desenvolvida em **Kotlin** com **Spring Boot 4**, oferecendo autenticação baseada em **JWT**, gestão de **usuários e roles**, e um módulo de **e-commerce simplificado** (produtos e pedidos com linhas). A documentação interativa da API está disponível via **Swagger UI** (Springdoc OpenAPI).
+API REST desenvolvida em **Kotlin** com **Spring Boot 4**, com objetivo de suprir o trabalho final da disciplina de Backend do curso de Desenvolvimento de Aplicativos Móveis.
 
----
-
-## Sumário
-
-- [Visão geral](#visão-geral)
-- [Stack tecnológica](#stack-tecnológica)
-- [Pré-requisitos](#pré-requisitos)
-- [Como executar](#como-executar)
-- [Configuração](#configuração)
-- [Segurança e JWT](#segurança-e-jwt)
-- [Documentação Swagger / OpenAPI](#documentação-swagger--openapi)
-- [Dados iniciais (seed)](#dados-iniciais-seed)
-- [Endpoints da API](#endpoints-da-api)
-- [Estrutura do projeto](#estrutura-do-projeto)
-- [Testes](#testes)
-- [Observações para produção](#observações-para-produção)
-
+Vídeo demonstração: https://www.youtube.com/watch?v=rt9-CZAouZ4
 ---
 
 ## Visão geral
